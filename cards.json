@@ -1,0 +1,12 @@
+﻿[
+  {
+    "CardNumber": "12131313131331",
+    "FullName": "John Johnlu",
+    "Balance": 150
+  },
+  {
+    "CardNumber": "99999999999999",
+    "FullName": "Ali Aliyev",
+    "Balance": 300
+  }
+]
